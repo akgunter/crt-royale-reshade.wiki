@@ -62,3 +62,28 @@ Tunes the gamma encoding for the deinterlacing pass. This lets you adjust for an
 _Boolean_
 
 Ordinarily, the even scanlines are draw during even-valued frames. This flips to drawing odd scanlines during even-valued frames. Usually this doesn't do much of anything, but occasionally it does. Toggle it to your liking.
+
+## Electron Beam
+### Beam Shape Mode
+_Digital, Linear, Gaussian, Multi-Source Gaussian_
+
+Alters the shape of the electron beam.
+
+Digital produces perfectly rectangular beams. Linear produces beams whose brightness decreases linearly with distance from the center. Gaussian beams have a realistic shape whose width varies with pixel brightness. Multi-Source Gaussian works better for wide and diffuse beams that overlap.
+
+### Beam Gap Width
+_Float between 0.1 and 5.0_
+
+Scales the width of the gaps between electron beams. Good for fine-tuning the 
+
+### Beam Min Sigma
+_Float greater than 0.0_
+
+Gaussian scanlines have a sigma parameter that varies with pixel brightness. This sets the minimum value for sigma, which affects the apparent brightness of the beam. This interacts with Beam Max Sigma to alter the contrast of the image.
+
+### Beam Max Sigma
+_Float greater than 0.0 and greater than Beam Min Sigma_
+
+Gaussian scanlines have a sigma parameter that varies with pixel brightness. This sets the maximum value for sigma, which affects the apparent brightness of the beam. This interacts with Beam Min Sigma to alter the contrast of the image.
+
+This should be greater than Beam Min Sigma, but breaking this rule shouldn't break anything.
