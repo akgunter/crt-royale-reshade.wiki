@@ -33,6 +33,17 @@ _Float greater than 0_
 
 Scales the aspect ratio of the triads without affecting their width. Basically has the effect of stretching or compressing the triads vertically. Note that it also affects the gaps between phosphors.
 
++++ <details><summary> +++
+Examples:
++++ </summary><div> +++
+|==========
+
+|image:https://user-images.githubusercontent.com/3475175/189540269-88d9ba43-3b67-490c-8fc1-e630f815afb1.png[Triad Aspect Ratio 0.5]|image:https://user-images.githubusercontent.com/3475175/189516516-e71b54b0-908d-45a4-a7f6-51bb12a96809.png[Triad Aspect Ratio 1.0]|image:https://user-images.githubusercontent.com/3475175/189540290-f20bcfbe-e8df-452e-a350-64a648709cda.png[Triad Aspect Ratio 2.0]
+|Triad Aspect Ratio 0.5|Triad Aspect Ratio 1.0|Triad Aspect Ratio 2.0
+|==========
++++ </div></details> +++
+
+
 === Phosphor Thickness
 _Float2 between 0 and 1_
 
@@ -72,8 +83,7 @@ Toggles how frequently this shader recomputes the phosphor mask. The math to gen
 === Enable Interlacing
 _Boolean_
 
-Toggles interlacing and deinterlacing. Note that this is highly sensitive to VSync and framerate quirks. This depends entirely on the application, and ReShade can't 
-
+Toggles interlacing and deinterlacing. Note that interlacing is highly sensitive to VSync and framerate quirks.
 === Deinterlacing Mode
 _None, Weaving, Blended Weaving, or Static_
 
