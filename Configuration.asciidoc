@@ -89,12 +89,12 @@ Toggles interlacing and deinterlacing. Note that interlacing is highly sensitive
 Examples:
 +++ </summary><div> +++
 |========
-|image:https://user-images.githubusercontent.com/3475175/189542887-1d54275c-93f4-41ec-9c64-074a348235d6.png[Interlacing Disabled]
-|Interlacing Disabled
+|image:https://user-images.githubusercontent.com/3475175/189546161-b5671138-f3f9-415a-bad8-b39d21de98a6.png[Interlacing Disabled]
+|Interlacing Disabled (Digital Scanlines, 3 pixels wide)
 |========
 |========
-|image:https://user-images.githubusercontent.com/3475175/189542928-a2b178b4-e850-44dc-81c4-dddbd1bfb9a7.png[Interlacing Enabled]
-|Interlacing Enabled
+|image:https://user-images.githubusercontent.com/3475175/189546165-abe92cb1-1ad1-4dea-8608-19dcd9f7a210.png[Interlacing Enabled]
+|Interlacing Enabled(Digital Scanlines, 3 pixels wide)
 |========
 +++ </div></details> +++
 
@@ -122,6 +122,22 @@ _Digital, Linear, Gaussian, or Multi-Source Gaussian_
 Alters the shape of the electron beam.
 
 Digital produces perfectly rectangular beams. Linear produces beams whose brightness decreases linearly with distance from the center. Gaussian beams have a realistic shape whose width varies with pixel brightness. Multi-Source Gaussian works better for wide and diffuse beams that overlap.
+
++++ <details><summary> +++
+Examples:
++++ </summary><div> +++
+|========
+|image:https://user-images.githubusercontent.com/3475175/189546474-f7608e4b-214a-4d34-a732-33f92fd9ebc7.png[Digital Beams]
+|Digital Beams
+|========
+|========
+|image:https://user-images.githubusercontent.com/3475175/189546510-355c22b1-682f-43a0-af21-77fa6d0d65bd.png[Linear Beams]
+|Linear Beams
+|========
+|========
+|image:https://user-images.githubusercontent.com/3475175/189546540-bb2c78ba-d041-4016-8f7f-3497422bfd61.png[Gaussian Beams]
+|Gaussian Beams
+|========
 
 === Beam Gap Width
 _Float between 0.1 and 5.0_
