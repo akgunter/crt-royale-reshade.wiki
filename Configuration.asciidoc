@@ -7,9 +7,10 @@ Chooses the type of phosphor mask. Important for simulating specific aesthetics 
 +++ <details><summary> +++
 Examples:
 +++ </summary><div> +++
-image:https://user-images.githubusercontent.com/3475175/189516507-4ece4ef2-e312-41d1-88aa-249d32c9ab24.png[Grille Mask]
-image:https://user-images.githubusercontent.com/3475175/189516516-e71b54b0-908d-45a4-a7f6-51bb12a96809.png[Slot Mask]
-image:https://user-images.githubusercontent.com/3475175/189516509-c002f234-9a95-4397-90a3-deebf784f18d.png[Shadow Mask]
+|==========
+|image:https://user-images.githubusercontent.com/3475175/189516507-4ece4ef2-e312-41d1-88aa-249d32c9ab24.png[Grille Mask]|image:https://user-images.githubusercontent.com/3475175/189516516-e71b54b0-908d-45a4-a7f6-51bb12a96809.png[Slot Mask]|image:https://user-images.githubusercontent.com/3475175/189516509-c002f234-9a95-4397-90a3-deebf784f18d.png[Shadow Mask]
+|Grille Mask|Slot Mask|Shadow Mask
+|==========
 +++ </div></details> +++
 
 === Mask Size Param
@@ -37,10 +38,29 @@ _Float2 between 0 and 1_
 
 Increasing this increases the apparent thickness of the phosphors along each axis.
 
++++ <details><summary> +++
+Examples:
++++ </summary><div> +++
+|==========
+|image:https://user-images.githubusercontent.com/3475175/189537574-9ac24d44-7d70-445e-af8b-e8ccc488adb3.png[Phosphor Thickness 0.1]|image:https://user-images.githubusercontent.com/3475175/189516516-e71b54b0-908d-45a4-a7f6-51bb12a96809.png[Phosphor Thickness 0.2]|image:https://user-images.githubusercontent.com/3475175/189537643-de516f9a-01c5-49f5-acbc-66c26c390bea.png[Phosphor Thickness 0.99]
+|Phosphor Thickness 0.1|Phosphor Thickness 0.2|Phosphor Thickness 0.99
+|==========
++++ </div></details> +++
+
 === Phosphor Sharpness
 _Float2 greater than 0_
 
 Increasing this makes the phosphors appear sharper with more well-defined gaps. Low values can actually blur the gaps away altogether. This is more noticeable with very wide triads than with narrow ones.
+
++++ <details><summary> +++
+Examples:
++++ </summary><div> +++
+|==========
+|image:https://user-images.githubusercontent.com/3475175/189538044-604dd25f-eea3-40a8-b1ec-917a9fe50baa.png[Phosphor Sharpness 5.0]|image:https://user-images.githubusercontent.com/3475175/189516516-e71b54b0-908d-45a4-a7f6-51bb12a96809.png[Phosphor Sharpness 50.0]|image:https://user-images.githubusercontent.com/3475175/189538066-b6fdb1b8-fcc7-482d-9019-6fc7197eb155.png[Phosphor Sharpness 500.0]
+|Phosphor Sharpness 5.0|Phosphor Sharpness 50.0|Phosphor Sharpness 500.0
+|==========
++++ </div></details> +++
+
 
 === Phosphor Update Interval
 _Every Frame or Every 60 Frames_
