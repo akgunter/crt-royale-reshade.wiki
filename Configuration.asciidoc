@@ -160,7 +160,7 @@ Multi-Source Gaussian is less prone to clipping when sigma is large.
 === Beam Gap Width
 _Float between 0.1 and 5.0_
 
-Scales the width of the gaps between electron beams. Good for fine-tuning the 
+Scales the width of the gaps between electron beams. Can be used to tune the apparent intensity of the beam.
 
 === Beam Min Sigma
 _Float greater than 0.0_
