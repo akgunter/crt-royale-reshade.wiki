@@ -255,6 +255,7 @@ If you write a more complex expression, I recommend you use parentheses aggressi
 
 ### USE_PHOSPHOR_TEXTURES
 _DEPRECATED_
+
 _Integer 0 or 1_
 
 Setting this to 1 switches over to the deprecated, slower phosphor mask algorithms. These worked by downsampling and tiling textures across the screen. The algorithm is prone to rounding errors and ringing artifacts, but I've left it in for now.
@@ -263,9 +264,12 @@ Will be removed in version 2.0.
 
 ### USE_LARGE_PHOSPHOR_MASK
 _DEPRECATED_
+
 _Integer 0 or 1_
 
 The phosphor mask can either be generated from a 128x128 texture or 524x524 texture.
+
+Will be removed in version 2.0.
 
 
 ### antialias_filter
