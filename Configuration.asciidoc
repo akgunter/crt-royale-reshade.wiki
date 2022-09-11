@@ -84,6 +84,20 @@ Toggles how frequently this shader recomputes the phosphor mask. The math to gen
 _Boolean_
 
 Toggles interlacing and deinterlacing. Note that interlacing is highly sensitive to VSync and framerate quirks.
+
++++ <details><summary> +++
+Examples:
++++ </summary><div> +++
+|========
+|image:https://user-images.githubusercontent.com/3475175/189542887-1d54275c-93f4-41ec-9c64-074a348235d6.png[Interlacing Disabled]
+|Interlacing Disabled
+|========
+|========
+|image:https://user-images.githubusercontent.com/3475175/189542928-a2b178b4-e850-44dc-81c4-dddbd1bfb9a7.png[Interlacing Enabled]
+|Interlacing Enabled
+|========
++++ </div></details> +++
+
 === Deinterlacing Mode
 _None, Weaving, Blended Weaving, or Static_
 
