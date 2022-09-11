@@ -65,7 +65,7 @@ Ordinarily, the even scanlines are draw during even-valued frames. This flips to
 
 ## Electron Beam
 ### Beam Shape Mode
-_Digital, Linear, Gaussian, Multi-Source Gaussian_
+_Digital, Linear, Gaussian, or Multi-Source Gaussian_
 
 Alters the shape of the electron beam.
 
@@ -87,3 +87,39 @@ _Float greater than 0.0 and greater than Beam Min Sigma_
 Gaussian scanlines have a sigma parameter that varies with pixel brightness. This sets the maximum value for sigma, which affects the apparent brightness of the beam. This interacts with Beam Min Sigma to alter the contrast of the image.
 
 This should be greater than Beam Min Sigma, but breaking this rule shouldn't break anything.
+
+### Beam Spot Power
+_Float greater than 0.0_
+
+Gaussian scanlines have a sigma parameter that varies with pixel brightness. Beam Spot Power controls how skewed this scaling is. Increasing the value skews towards larger values of sigma, which increases the typical beam intensity.
+
+### Beam Horiz Filter
+_None, Quilez, Gaussian, or Lanczos_
+
+In real CRT's, the electron beam is a 2D spot that traverses the phosphor mask. This setting controls the horizontal shape of the electron beam, which produces a small-scale blurring effect.
+
+None disables this effect and treats the electron beam as infinitely narrow. Quilez is a fast approximation of this blurring effect that blends pairs of neighboring pixels. Gaussian is a more accurate and tunable algorithm that blends four neighboring pixels. Lanczos uses a Lanczos filter to combine four neighboring pixels, which should tend to have a sharpening effect instead of a blurring.
+
+Disclaimer: I can't for the life of me see a meaningful difference in these settings. It's possible that this needs to scale with Scanline Width.
+
+### Beam Horiz Sigma
+_Float between 0.01 and 0.67_
+
+For Gaussian Horiz Filter, increasing this makes the filter blend more strongly.
+
+### Beam Horiz Linear RGB Weight
+_Float between 0.0 and 1.0_
+
+This doesn't currently have any effect. The latest preprocessor settings for crt-royale, which I largely left alone, make this a no-op.
+
+The Gaussian Horiz Filter calculates a blend between the linear RGB values and the gamma-corrected RGB values. In theory, increasing this makes brighter colors dominate dimmer ones. In practice, the gamma value used for this part of the pipeline is set to 1.0; so the "gamma-corrected" RGB values are the same as the linear RGB values.
+
+### Convergence Offset X RGB
+_Float between -10.0 and 10.0_
+
+Simulates horizontal misalignment of each of the RGB channels. Note that this does not alter the colors rendered, only their alignment.
+
+### Convergence Offset Y RGB
+_Float between -10.0 and 10.0_
+
+Simulates vertical misalignment of each of the RGB channels.
