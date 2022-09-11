@@ -4,6 +4,14 @@ _Grille, Slot, or Shadow_
 
 Chooses the type of phosphor mask. Important for simulating specific aesthetics or monitors.
 
++++ <details><summary> +++
+Examples:
++++ </summary><div> +++
+image:https://user-images.githubusercontent.com/3475175/189516507-4ece4ef2-e312-41d1-88aa-249d32c9ab24.png[Grille Mask]
+image:https://user-images.githubusercontent.com/3475175/189516516-e71b54b0-908d-45a4-a7f6-51bb12a96809.png[Slot Mask]
+image:https://user-images.githubusercontent.com/3475175/189516509-c002f234-9a95-4397-90a3-deebf784f18d.png[Shadow Mask]
++++ </div></details> +++
+
 === Mask Size Param
 _Triad Width or Num Triads Across_
 
