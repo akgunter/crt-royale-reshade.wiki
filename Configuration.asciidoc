@@ -123,6 +123,8 @@ Alters the shape of the electron beam.
 
 Digital produces perfectly rectangular beams. Linear produces beams whose brightness decreases linearly with distance from the center. Gaussian beams have a realistic shape whose width varies with pixel brightness. Multi-Source Gaussian works better for wide and diffuse beams that overlap.
 
+Linear beams are good for very narrow scanlines. Gaussian beams are more realistic for wider scanlines, but they can throw colors off with narrow scanlines.
+
 +++ <details><summary> +++
 Examples:
 +++ </summary><div> +++
