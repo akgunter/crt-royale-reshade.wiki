@@ -129,16 +129,32 @@ Linear beams are good for very narrow scanlines. Gaussian beams are more realist
 Examples:
 +++ </summary><div> +++
 |========
-|image:https://user-images.githubusercontent.com/3475175/189546474-f7608e4b-214a-4d34-a732-33f92fd9ebc7.png[Digital Beams]
+|image:https://user-images.githubusercontent.com/3475175/189548169-9056b59b-1f47-4094-bfc5-44f534f0eb56.png[Digital Beams]
 |Digital Beams
+
+Left: 3 pixels wide +
+Right: 30 pixels wide
 |========
 |========
-|image:https://user-images.githubusercontent.com/3475175/189546510-355c22b1-682f-43a0-af21-77fa6d0d65bd.png[Linear Beams]
+|image:https://user-images.githubusercontent.com/3475175/189548192-0bf16ae0-94b9-4973-9ac4-9cc23960782a.png[Linear Beams]
 |Linear Beams
+
+Left: 3 pixels wide +
+Right: 30 pixels wide
 |========
 |========
-|image:https://user-images.githubusercontent.com/3475175/189546540-bb2c78ba-d041-4016-8f7f-3497422bfd61.png[Gaussian Beams]
+|image:https://user-images.githubusercontent.com/3475175/189548208-5d7f5e13-ed20-4d82-9a80-ea1c0ae4cde9.png[Gaussian Beams]
 |Gaussian Beams
+
+Left: 3 pixels wide +
+Right: 30 pixels wide
+|========
+|========
+|image:https://user-images.githubusercontent.com/3475175/189548350-39a712b1-1a1b-4676-8faa-f78fd18284a5.png[Gaussian vs Multi-Source Gaussian]
+|Left: Gaussian Beams (Large Max Sigma) +
+Right: Multi-Source Gaussian Beams (Large Max Sigma)
+
+Multi-Source Gaussian is less prone to clipping when sigma is large.
 |========
 
 === Beam Gap Width
