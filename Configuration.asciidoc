@@ -1,4 +1,4 @@
-== Phosphor Mask
+= Phosphor Mask
 === Mask Type
 _Grille, Slot, or Shadow_
 
@@ -79,7 +79,7 @@ _Every Frame or Every 60 Frames_
 Toggles how frequently this shader recomputes the phosphor mask. The math to generate it is relatively expensive, and it only changes when you're making adjustments. Setting this to Every 60 Frames can recover a few hundred microseconds on your GPU without affecting the shader's appearance.
 
 
-== Interlacing and Scanlines
+= Interlacing and Scanlines
 === Enable Interlacing
 _Boolean_
 
@@ -115,7 +115,7 @@ _Boolean_
 
 Ordinarily, the even scanlines are draw during even-valued frames. This flips to drawing odd scanlines during even-valued frames. Usually this doesn't do much of anything, but occasionally it does. Toggle it to your liking.
 
-== Electron Beam
+= Electron Beam
 === Beam Shape Mode
 _Digital, Linear, Gaussian, or Multi-Source Gaussian_
 
@@ -210,7 +210,7 @@ _Float between -10.0 and 10.0_
 
 Simulates vertical misalignment of each of the RGB channels.
 
-== Colors and Effects
+= Colors and Effects
 === CRT Gamma
 _Float between 1.0 and 5.0_
 
@@ -246,7 +246,7 @@ _Float between 0.0 and 1.0_
 
 Applies additional smoothing to the bloom effect. Similar to Diffusion, except it doesn't produce a glow.
 
-== Screen Geometry
+= Screen Geometry
 === Geom Mode
 _Flat, Spherical, Spherical (Alt), and Cylindrical_
 
@@ -281,7 +281,7 @@ _Float greater than 1.0_
 
 Scales the width and height of the area covered by the electron beam. Has the effect of either squishing or stretching the image without altering the simulated screen.
 
-== Screen Border
+= Screen Border
 === Border Size
 _Float between 0.0 and 0.5_
 
@@ -297,7 +297,7 @@ _Float greater than 0.0_
 
 Shifts the inner border of the vignette. Smaller values make the interior of the screen somewhat darker.
 
-== Preprocessor Definitions
+= Preprocessor Definitions
 === CONTENT_BOX_VISIBLE
 _Integer 0 or 1_
 
