@@ -1,4 +1,5 @@
 = Phosphor Mask
+
 === Mask Type
 _Grille, Slot, or Shadow_
 
@@ -97,6 +98,10 @@ Examples:
 |Interlacing Enabled(Digital Scanlines, 3 pixels wide)
 |========
 +++ </div></details> +++
+
+=== Scanline Thickness
+_Integer between 1 and 30_
+Sets the height of the scanlines in pixels
 
 === Deinterlacing Mode
 _None, Weaving, Blended Weaving, or Static_
