@@ -101,7 +101,7 @@ Examples:
 
 === Scanline Thickness
 _Integer between 1 and 30_
-Sets the height of the scanlines in pixels
+Sets the height of the scanlines in pixels.
 
 === Deinterlacing Mode
 _None, Weaving, Blended Weaving, or Static_
