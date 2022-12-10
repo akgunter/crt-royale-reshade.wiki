@@ -36,11 +36,11 @@ Many games, particularly emulated ones, don't actually fill the entire screen. S
 '''
 . Set CONTENT_BOX_VISIBLE to 1 to draw the Content Box on the screen. This disables the rest of the shader, so you can see clearly.
 . Toggle CONTENT_BOX_INSCRIBED whenever you want to swap between drawing the box inside or outside the game's edge.
-. Tune CONTENT_HEIGHT until the box aligns with the edge of the screen. Don't stress about getting it pixel-perfect if you don't want to.
+. Tune CONTENT_HEIGHT until the box aligns with the top and bottom edges of the game. Don't stress about getting it pixel-perfect if you don't want to.
+** If the game is rendered off-center, then use CONTENT_CENTER_X and CONTENT_CENTER_Y to adjust for that.
 . Now you can set CONTENT_WIDTH.
 ** Option 1: Tune it manually like you did with CONTENT_HEIGHT.
 ** Option 2: Set it programmatically if you know the aspect ratio of your game. E.g. `CONTENT_HEIGHT * 4.0 / 3.0` if your game uses a 4:3 aspect ratio.
-. If the game is rendered off-center, then use CONTENT_CENTER_X and CONTENT_CENTER_Y to adjust for that.
 . Set CONTENT_BOX_VISIBLE to 0 to re-enable the main shader.
 
 '''
