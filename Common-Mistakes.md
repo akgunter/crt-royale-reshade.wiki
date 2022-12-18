@@ -4,3 +4,8 @@ Many games, particularly from the early-to-mid 2000's, can use different tone ma
 If you're playing such a game, you will need to make sure it's configured for a CRT. Otherwise shadows will be way too dark, and highlights will be way too bright. Typically this will take the form of a config value that says your monitor is a TV. There might also be settings for limiting the dynamic range.
 
 Dynamic range is often clamped using a 0-255 scale. For crt-royale-reshade on a modern monitor, you'll likely want to leave the white point (the max) at 255 and set the black point (the min) to 16'ish. This will leave highlights alone, but will prevent shadows from becoming pitch-black. If highlights are pure white, you can reduce the white point to something like 239'ish.
+
+# HDR
+You should use HDR if possible.
+
+You don't have to, so technically this isn't a mistake. But it'll look a lot better if you do. It'll let your LCD monitor get closer to the peak brightness that CRTs were capable of.
