@@ -5,7 +5,7 @@ If you're playing such a game, you will need to make sure it's configured for a 
 
 Dynamic range is often clamped using a 0-255 scale. For crt-royale-reshade on a modern monitor, you'll likely want to leave the white point (the max) at 255 and set the black point (the min) to 16'ish. This will leave highlights alone, but will prevent shadows from becoming pitch-black. If highlights are pure white, you can reduce the white point to something like 239'ish.
 
-If your game has this kind of issue, but its configs aren't able to fix it, you can use [Marty's Lightroom shader](https://github.com/martymcmodding/qUINT). Simply set the Black Level to something like -16.
+If your game has this kind of issue, but its configs aren't able to fix it, you can use [Marty's Lightroom shader](https://github.com/martymcmodding/qUINT). Simply set the Black Level to something like -16. Alternatively, if you're feeling fancy you can play with the various global curves and get an even better result.
 
 # HDR
 You should use HDR if possible.
