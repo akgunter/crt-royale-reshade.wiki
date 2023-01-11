@@ -40,7 +40,7 @@ My usual strategy is to run the game in a low-res window, clone it to a fullscre
 
 1. Launch your game at your desired resolution. You'll probably need to launch it in windowed mode, or at least in borderless fullscreen mode. It probably won't work correctly in true fullscreen mode.
 2. Launch Shader Glass. Load your base profile from before. Then set the following in this order:
-  a. Input: <your game's window, refresh if need be>
+  a. Input: <your game's window> (refresh if you don't see the window)
   b. Scale: Free
   c. Fullscreen (press M to show/hide the menu bar, so you can leave fullscreen)
 3. You can click the Shader Glass window, and it'll bring your game into focus. And you can use Alt-Tab to focus back on the Shader Glass window itself.
