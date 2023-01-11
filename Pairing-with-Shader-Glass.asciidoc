@@ -17,7 +17,7 @@ You'll only need to do this once, or at least not very often. Bear in mind, Shad
 {nbsp} +
 {nbsp} +
 
-1. Download and install the https://github.com/mausimus/ShaderGlass/releases[latest release] of Shader Glass, whatever version that may be. Unzip it and move it somewhere you like. I recommend against putting it in Program Files, though, because that'll likely cause problems ReShade later.
+1. Download and install the https://github.com/mausimus/ShaderGlass/releases[latest release] of Shader Glass, whatever version that may be. Unzip it and move it somewhere you like. I recommend against putting it in Program Files, though, because that'll likely cause problems with ReShade later.
 2. Install ReShade to ShaderGlass.exe. Currently it uses the DX11 API. You'll need the following shaders:
   * CRT-Royale, obviously. Since you're probably trying to use it.
   * https://github.com/Fubaxiusz/fubax-shaders/blob/master/Shaders/AspectRatio.fx[AspectRatio.fx] from fubax-shaders. Available in the ReShade installer and important for fixing scaling issues with Shader Glass when in fullscreen.
