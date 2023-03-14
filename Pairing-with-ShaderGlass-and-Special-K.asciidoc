@@ -1,0 +1,77 @@
+The whole point of this port was to make it possible to use CRT-Royale on any retro game, not just the ones that work in RetroArch. Unfortunately some games and applications don't play nicely with ReShade out of the box. Some games don't have good UI scaling. Others don't do fullscreen very well. Some even predate DX9.
+
+We can usually +++<s>beat them into submission</s>+++ persuade them to cooperate with either Special K, ShaderGlass, or a combination of the two.
+
+# ShaderGlass (for fussy games)
+https://github.com/mausimus/ShaderGlass[ShaderGlass] is usually all we need. Instead of injecting ReShade into our game, we can use ShaderGlass to capture and display our game's window. ShaderGlass uses DX11, so we can inject ReShade into it instead. Done correctly, this has the added benefit of letting us run the game in its original resolution, while CRT-Royale can render in high resolution. If you're encountering performance issues with ReShade in a DX9 game, have a game that doesn't do fullscreen right, or have a game that just plain can't work with ReShade, then ShaderGlass is probably what you're looking for.
+{nbsp} +
+
+## ShaderGlass Installation
+You'll only need to do this once, or at least not very often. Bear in mind, ShaderGlass isn't specific to any games; so I recommend keeping it generic. That way you can use it for multiple games without too many headaches.
+{nbsp} +
+{nbsp} +
+
+1. Download and install the https://github.com/mausimus/ShaderGlass/releases[latest release] of ShaderGlass, whatever version that may be. Unzip it and move it somewhere you like. I recommend against putting it in Program Files, though, because that'll cause problems with ReShade later.
+2. Install ReShade to ShaderGlass.exe. Currently it uses the DX11 API. You'll need the following shaders:
+  * CRT-Royale, obviously. Since you're probably trying to use it.
+  * https://github.com/Fubaxiusz/fubax-shaders/blob/master/Shaders/AspectRatio.fx[AspectRatio.fx] from fubax-shaders. Available in the ReShade installer and important for fixing scaling issues with ShaderGlass when in fullscreen.
+  * Alternatively, https://github.com/akgunter/reshade-utility-shaders/blob/main/reshade-shaders/Shaders/Unstretch.fx[Unstretch.fx] from my other repo. You'll have to install it manually in `reshade-shaders/Shaders`, but I made it for this exact use case.
+3. Save a ShaderGlass profile for yourself. I recommend the following settings:
+  * Pixel Size: x1
+  * Aspect Ratio Correction: none
+  * Frame Skip: none
+  * Shader: none
+
+{nbsp} +
+{nbsp} +
+
+## Game & ShaderGlass Startup
+You'll have to do these steps every time you launch your game. I recommend defining a different ReShade preset for each game you want to use ShaderGlass with because they can be quite different.
+
+My usual strategy is to run the game in a low-res window, clone it to a fullscreen ShaderGlass, and use another shader to fix the aspect ratio.
+{nbsp} +
+{nbsp} +
+
+1. Launch your game at your desired resolution. You'll probably need to launch it in windowed mode, or at least in borderless fullscreen mode. It probably won't work correctly in true fullscreen mode.
+2. Launch ShaderGlass. Load your base profile from before. Then set the following in this order:
+  a. Input: <your game's window> (refresh if you don't see the window)
+  b. Scale: Free
+  c. Fullscreen (press M to show/hide the menu bar, so you can leave fullscreen)
+3. You can click the ShaderGlass window, and it'll bring your game into focus. And you can use Alt-Tab to focus back on the ShaderGlass window itself.
+4. With the ShaderGlass window in focus, press Home to open ReShade and start configuring stuff.
+  a. Place AspectRatio.fx or Unstretch.fx first. Make sure they're configured correctly, so your game's content isn't stretched or compressed. Only activate one or the other, not both.
+  b. https://github.com/akgunter/crt-royale-reshade/wiki/Quickstart#configuring-the-content-box[Configure CRT-Royale's Content Box correctly], or it won't look right.
+  c. Configure the rest of CRT-Royale however you like. Remember that it'll be running at your display's resolution, while your game will be running at some other resolution.
+  d. Configure whatever other shaders you decide you want to use. As a rule of thumb, place effects before CRT-Royale if you want to modify the appearance of the game (i.e. the CRT's input). Place effects after CRT-Royale if you want to modify the appearance of the CRT itself (i.e. the CRT's output).
+
+# Special K with ShaderGlass (for extra fussy games)
+https://wiki.special-k.info/[Special K] describes itself quite accurately as a Swiss Army knife for gaming. It does a little bit of everything.
+
+A common issue with ShaderGlass and retro games is that the game doesn't capture the mouse correctly, or the game forces itself to the front every time you click on the ShaderGlass window. Or both, or some other annoying thing. We can use Special K to force the two applications to get along.
+
+## Install Special K to the Game
+Special K already has detailed installation instructions, so I'm not going to rewrite them. You can either use the https://wiki.special-k.info/en/SpecialK/Global[global] or the https://wiki.special-k.info/en/SpecialK/Local[local] installation method, whichever one works for your game. If you don't see a big obnoxious Special K banner at the top of the game, then it probably didn't work.
+
+If your game uses DX8 or older or DirectDraw or something of that sort, you'll probably need dgVoodoo 2. Follow https://wiki.special-k.info/en/SpecialK/dgVoodoo[Special K's instructions] for installing it. You might need to mess around with the SwapChain Management settings to make it behave, but that'll be game-specific.
+
+## Install Special K to ShaderGlass
+Install Special K to ShaderGlass itself too, using whatever method works.
+
+If you choose to use the https://wiki.special-k.info/en/SpecialK/Global[global] installation method, you'll likely have to use the "+ Add Game" button in the bottom left the window to add ShaderGlass to SKIF's library. Then use SKIF to launch ShaderGlass like you would any other game.
+
+If you opt for the https://wiki.special-k.info/en/SpecialK/Local[local installation method], you'll need to use the https://wiki.special-k.info/en/SpecialK/ReShade#plugin-system[plugin system to inject ReShade]. After you copy/paste their `[Import.ReShade64]` snippet, you'll need to set `When=Early` in order for it to work.
+
+When you launch ShaderGlass, you should see banners for both Special K and ReShade at the start. Make sure that you can open both of their UI's, and make sure they don't break after you load a ShaderGlass profile.
+
+## Use Special K to Control Window Layering
+Now we have Special K installed to both the game and to ShaderGlass. This gives us control over both windows' behaviors, but pay close attention to which one you're dealing with. It'll be easy to get mixed up.
+
+1. Launch your game with Special K running inside it. Open the Special K UI *_inside the game_*.
+  a. Find the setting Window Management -> Style and Position -> Window Layering. Set it to "Prevent Always-On-Top".
+  b. Find the setting Window Management -> Input/Output Behavior -> Cursor Boundaries. Set it to "Keep Inside Window".
+2. Launch ShaderGlass with both Special K and ReShade running. Hook it into your game like normal (i.e. the way I described in the ShaderGlass section.)
+3. After ShaderGlass is in fullscreen mode, open the SpecialK UI *_inside ShaderGlass_*.
+  a. Find the setting Window Management -> Style and Position -> Window Layering. Set it to "Force Always-On-Top".
+  b. When you're done playing, you can set this back to "No Preference" before closing ShaderGlass.
+
+Now, when you click on ShaderGlass's viewport, it'll pass focus through to your game. When that happens, your game will capture your cursor and prevent you from clicking outside the game; and it'll feel like the game itself is fullscreen. Simultaneously, ShaderGlass will be forced to always display on top; so your game won't pop up to the front and obstruct ShaderGlass.
