@@ -63,7 +63,7 @@ If your game uses DX8 or older or DirectDraw or something of that sort, you'll p
 ## Install Special K to ShaderGlass
 Install Special K to ShaderGlass itself too, using whatever method works.
 
-If you choose to use the https://wiki.special-k.info/en/SpecialK/Global[global] installation method, you'll likely have to use the "+ Add Game" button in the bottom left the window to add ShaderGlass to SKIF's library. Then use SKIF to launch ShaderGlass like you would any other game.
+If you choose to use the https://wiki.special-k.info/en/SpecialK/Global[global] installation method, you'll likely have to use the "+ Add Game" button in the bottom left of the window to add ShaderGlass to SKIF's library. Then use SKIF to launch ShaderGlass like you would any other game.
 
 If you opt for the https://wiki.special-k.info/en/SpecialK/Local[local installation method], you'll need to use the https://wiki.special-k.info/en/SpecialK/ReShade#plugin-system[plugin system to inject ReShade]. After you copy/paste their `[Import.ReShade64]` snippet, you'll need to set `When=Early` in order for it to work.
 
